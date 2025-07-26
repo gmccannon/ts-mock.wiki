@@ -33,7 +33,7 @@ import { createMock } from 'ts-mock';
 const mockUser: UserProfile = generateMock("UserProfile");
 
 // Generate a mock with some overrides
-const mockWithOverrides = createMock('UserProfile', {
+const mockWithOverrides: UserProfile = createMock('UserProfile', {
   name: 'Rose',
   preferences: { notifications: true },
 });
