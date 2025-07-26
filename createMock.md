@@ -1,0 +1,37 @@
+# createMock
+
+## Description
+
+`createMock` generates a fully mocked object for a given TypeScript type by analyzing your project’s source code using the TypeScript compiler API (`ts-morph`). It automatically fills all properties with default mock values and allows you to provide overrides to customize specific fields.
+
+This utility helps simplify unit testing by avoiding the need to manually construct large or complex test objects, while still enabling precise control over important test values.
+
+---
+
+## Usage
+
+```ts
+import { createMock } from 'ts-mock';
+
+type UserProfile = {
+  id: number;
+  name: string;
+  address: {
+    city: string;
+    zip: string;
+  };
+  preferences: {
+    theme: string;
+    notifications: boolean;
+  };
+  createdAt: Date;
+};
+
+// Generate a full mock object for the UserProfile type
+const mockUser = createMock('UserProfile');
+
+// Generate a mock with some overrides
+const mockWithOverrides = createMock('UserProfile', {
+  name: 'Alice',
+  address: { city: 'Seattle' },
+});
