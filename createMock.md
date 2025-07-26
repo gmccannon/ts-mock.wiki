@@ -25,6 +25,7 @@ type UserProfile = {
 };
 ```
 
+A test case can be written like so
 ```ts
 import { createMock } from 'ts-mock';
 
@@ -33,6 +34,9 @@ const mockUser = createMock('UserProfile');
 
 // Generate a mock with some overrides
 const mockWithOverrides = createMock('UserProfile', {
-  name: 'Alice',
-  address: { city: 'Seattle' },
+  name: 'Rose',
+  preferences: { notifications: true },
 });
+
+console.log(mockWithOverrides.name);        // Output: Rose
+console.log(mockWithOverrides.address.zip); // Output: (auto-generated default)
