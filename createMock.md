@@ -1,5 +1,3 @@
-# createMock
-
 ## Description
 
 `createMock` generates a fully mocked object for a given TypeScript type by analyzing your project’s source code using the TypeScript compiler API (`ts-morph`). It automatically fills all properties with default mock values and allows you to provide overrides to customize specific fields.
