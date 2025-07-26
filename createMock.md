@@ -8,9 +8,8 @@ This utility helps simplify unit testing by avoiding the need to manually constr
 
 ## Usage
 
+Assume a UserProfile Type is declared
 ```ts
-import { createMock } from 'ts-mock';
-
 type UserProfile = {
   id: number;
   name: string;
@@ -24,6 +23,10 @@ type UserProfile = {
   };
   createdAt: Date;
 };
+```
+
+```ts
+import { createMock } from 'ts-mock';
 
 // Generate a full mock object for the UserProfile type
 const mockUser = createMock('UserProfile');
