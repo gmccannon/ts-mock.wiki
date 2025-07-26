@@ -25,12 +25,12 @@ type UserProfile = {
 };
 ```
 
-A test case can be written like so
+A mock object of type `UserProfile` can be quickly created with `createMock`
 ```ts
 import { createMock } from 'ts-mock';
 
 // Generate a full mock object for the UserProfile type
-const mockUser = createMock('UserProfile');
+const mockUser: UserProfile = generateMock("UserProfile");
 
 // Generate a mock with some overrides
 const mockWithOverrides = createMock('UserProfile', {
