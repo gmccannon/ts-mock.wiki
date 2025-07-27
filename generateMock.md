@@ -40,3 +40,19 @@ const mockWithOverrides: UserProfile = generateMock('UserProfile', {
 
 console.log(mockWithOverrides.name);        // Output: Rose
 console.log(mockWithOverrides.address.zip); // Output: (auto-generated default)
+```
+
+`generateMock` can be used in test cases like so
+```ts
+import { generateMock } from 'ts-mock';
+
+it('should update the user theme', () => {
+  const mockUser: UserProfile = generateMock("UserProfile", {
+    preferences: { theme: "light" },
+  });
+  
+  const updatedMockUser = updateTheme(mockUser, 'dark');
+  
+  expect(updatedMockUser.preferences.theme).toBe('dark');
+});
+```
