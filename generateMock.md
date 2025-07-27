@@ -42,7 +42,7 @@ console.log(mockWithOverrides.name);        // Output: Rose
 console.log(mockWithOverrides.address.zip); // Output: (auto-generated default)
 ```
 
-`generateMock` can be used in test cases like so
+`generateMock` can be used with **vitest** like so
 ```ts
 import { generateMock } from 'ts-mock';
 
