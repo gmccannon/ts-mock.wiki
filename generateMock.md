@@ -34,11 +34,11 @@ const mockUser: UserProfile = generateMock("UserProfile");
 
 // Generate a mock with some overrides
 const mockWithOverrides: UserProfile = generateMock('UserProfile', {
-  name: 'Rose',
+  name: 'Jean-Luc',
   preferences: { notifications: true },
 });
 
-console.log(mockWithOverrides.name);        // Output: Rose
+console.log(mockWithOverrides.name);        // Output: Jean-Luc
 console.log(mockWithOverrides.address.zip); // Output: (auto-generated default)
 ```
 
