@@ -51,7 +51,7 @@ it('should update the user theme', () => {
     preferences: { theme: "light" },
   });
   
-  const updatedMockUser = updateTheme(mockUser, 'dark');
+  const updatedMockUser: UserProfile = updateTheme(mockUser, 'dark');
   
   expect(updatedMockUser.preferences.theme).toBe('dark');
 });
